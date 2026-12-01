@@ -4,7 +4,7 @@
 local _, PC = ...
 
 PC.AddonCatalog = {
-    generatedAt = "2026-12-01T15:13:42Z",
+    generatedAt = "2026-12-01T21:13:12Z",
     addons = {
         {
             folder = "BetterTogether",
