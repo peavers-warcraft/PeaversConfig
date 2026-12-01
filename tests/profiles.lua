@@ -1,3 +1,4 @@
+---@diagnostic disable: duplicate-set-field
 --------------------------------------------------------------------------------
 -- Profiles belong to the character that picked them.
 --
