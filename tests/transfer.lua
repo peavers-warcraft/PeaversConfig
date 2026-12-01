@@ -1,3 +1,4 @@
+---@diagnostic disable: duplicate-set-field
 --------------------------------------------------------------------------------
 -- Import / Export, end to end, without a game client.
 --
