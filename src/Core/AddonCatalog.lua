@@ -4,13 +4,19 @@
 local _, PC = ...
 
 PC.AddonCatalog = {
-    generatedAt = "2026-12-01T21:13:12Z",
+    generatedAt = "2026-12-08T21:23:16Z",
     addons = {
         {
             folder = "BetterTogether",
             name = "Better Together",
             description = "Partner readiness dashboard for duo play.",
             tags = { "social", "utility" },
+        },
+        {
+            folder = "Downrank",
+            name = "Downrank",
+            description = "Copies your healing ranks, +healing and crit for the Downrank website, which shows which rank of each heal to cast. Type /downrank.",
+            tags = {  },
         },
         {
             folder = "ForeverMarkets",
@@ -173,6 +179,12 @@ PC.AddonCatalog = {
             name = "Peavers Remembers You",
             description = "Records players you group with and notifies you when you meet them again",
             tags = { "raid", "party", "group" },
+        },
+        {
+            folder = "PeaversRollCall",
+            name = "Peavers Roll Call",
+            description = "See who won every loot roll, and who picked Need, Greed or Pass, at a glance. Each drop is a leaf of a parchment ledger: players down the side, choices across the top, every roll inked in as it lands - party or raid.",
+            tags = { "loot", "raid", "dungeons", "group", "lightweight" },
         },
         {
             folder = "PeaversScaler",
