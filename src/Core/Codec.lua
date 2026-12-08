@@ -128,6 +128,8 @@ end
 -- Parsing
 --------------------------------------------------------------------------------
 
+-- Reads one value at pos: the value and the position after it, or nil and why.
+---@type fun(s: string, pos: integer, depth: integer): any, any
 local ReadValue
 
 local function ReadNumber(s, pos, isInt)
